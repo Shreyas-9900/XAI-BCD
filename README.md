@@ -12,8 +12,6 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
-![Last commit](https://img.shields.io/github/last-commit/sunil-kulkarni/Capstone?style=flat-square&color=6366F1)
-![Repo size](https://img.shields.io/github/repo-size/sunil-kulkarni/Capstone?style=flat-square&color=22D3EE)
 ![Scope](https://img.shields.io/badge/scope-research%20only-F59E0B?style=flat-square)
 
 **An end-to-end research application that classifies H&E-stained breast histopathology images as<br/>Benign, Malignant or Normal, and shows where the model attended.**
@@ -21,6 +19,9 @@
 [Demo](#application-preview) · [Features](#key-features) · [Architecture](#architecture) · [Pipeline](#processing-pipeline) · [Setup](#setup) · [Limitations](#research-scope-and-limitations)
 
 </div>
+
+> [!IMPORTANT]
+> **This is a project showcase repository.** It contains only this README. The source code and model checkpoints are kept in a private repository, so there is no runnable code here.
 
 ---
 
@@ -46,14 +47,14 @@
 
 | Feature | What it does |
 | :--- | :--- |
-| 🎨 **Stain normalization** | A custom StainGAN reduces colour variation between stained images. |
-| 🔬 **Image enhancement** | Unsharp-mask sharpening, then CLAHE on the lightness channel. |
-| 🧩 **Overlapping patches** | 256×256 patches with a stride of 128 (50% overlap). |
-| 🧠 **Dual-stream features** | Phikon and CTransPath (Swin Transformer) encode every patch. |
-| 🔗 **Cross-attention fusion** | Phikon features query CTransPath features. |
-| 🗳️ **Five-model ensemble** | Class probabilities from five Transformer MIL models are averaged. |
-| 🔥 **Attention heatmaps** | Patch attention is averaged, interpolated and overlaid on the image. |
-| ⚡ **Web application** | FastAPI backend with a browser interface; models load concurrently at startup and patches are processed in batches. |
+| **Stain normalization** | A custom StainGAN reduces colour variation between stained images. |
+| **Image enhancement** | Unsharp-mask sharpening, then CLAHE on the lightness channel. |
+| **Overlapping patches** | 256×256 patches with a stride of 128 (50% overlap). |
+| **Dual-stream features** | Phikon and CTransPath (Swin Transformer) encode every patch. |
+| **Cross-attention fusion** | Phikon features query CTransPath features. |
+| **Five-model ensemble** | Class probabilities from five Transformer MIL models are averaged. |
+| **Attention heatmaps** | Patch attention is averaged, interpolated and overlaid on the image. |
+| **Web application** | FastAPI backend with a browser interface; models load concurrently at startup and patches are processed in batches. |
 
 ---
 
@@ -153,7 +154,7 @@ Labels are given per image, not per patch. MIL treats each image as a *bag* of p
 
 ## Project Structure
 
-> This public repository is a documentation-only portfolio showcase. The implementation, model checkpoints and datasets are maintained separately. The layout below describes the implementation.
+> This is the layout of the private source repository. These files are not part of this showcase.
 
 ```text
 Capstone/
@@ -171,7 +172,7 @@ Capstone/
 
 ## Setup
 
-> These steps require access to the separately maintained implementation and checkpoints. A CUDA-capable GPU is recommended.
+> These steps are for users with access to the private source repository. A CUDA-capable GPU is recommended.
 
 **Prerequisite:** Python 3.10+
 
@@ -179,7 +180,7 @@ Capstone/
 
 [BACH Breast Cancer Histology Images (Kaggle)](https://www.kaggle.com/datasets/truthisneverlinear/bach-breast-cancer-histology-images)
 
-### 2. Clone the repository
+### 2. Clone the private repository (access required)
 
 ```bash
 git clone https://github.com/sunil-kulkarni/Capstone.git
