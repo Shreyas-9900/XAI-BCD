@@ -21,7 +21,7 @@
 </div>
 
 > [!IMPORTANT]
-> **This is a project showcase repository.** It contains only this README. The source code and model checkpoints are kept in a private repository, so there is no runnable code here.
+> **This is a project showcase repository.** It contains only this README and its screenshots. The source code and model checkpoints are kept in a private repository, so there is no runnable code here.
 
 ---
 
@@ -29,13 +29,13 @@
 
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/ed896fb3-31de-4d92-9ba4-6bb393d191d7" alt="Application dashboard showing image upload and classification results" width="100%" />
+<img src="assets/dashboard.png" alt="Application dashboard showing image upload and classification results" width="100%" />
 
 <sub><b>Figure 1.</b> Analysis dashboard: image upload, predicted class and per-class confidence.</sub>
 
 <br/><br/>
 
-<img src="https://github.com/user-attachments/assets/e615b0bd-320a-4f31-99ed-cc8a8fef22aa" alt="MIL attention heatmap overlaid on a histopathology image" width="80%" />
+<img src="assets/attention-heatmap.png" alt="MIL attention heatmap overlaid on a histopathology image" width="80%" />
 
 <sub><b>Figure 2.</b> MIL attention heatmap. Warmer regions received more attention from the ensemble.</sub>
 
